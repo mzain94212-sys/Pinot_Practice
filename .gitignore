@@ -1,0 +1,7 @@
+pinot/
+*.jar
+*.tar.gz
+target/
+build/
+logs/
+*.log
